@@ -77,7 +77,8 @@ This assessment demonstrates my technical knowledge, analytical thinking, and ab
 
 Author
 
-Name: SATHYA R
+Name: SIVAROOBAN K
+
 
 Assessment: HCL Technical Assessment
 
