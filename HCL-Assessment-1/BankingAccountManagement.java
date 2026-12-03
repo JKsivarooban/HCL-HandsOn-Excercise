@@ -58,7 +58,7 @@ public class Main {
             account = new CurrentAccount(number, balance, limit);
         }
 
-        System.out.printf("%.2f%n", account.calculateFinalBalance());
+        System.out.printf( account.calculateFinalBalance());
 
         sc.close();
     }
